@@ -1,3 +1,72 @@
-@import 'tailwindcss';
-@plugin '@tailwindcss/forms';
-@plugin '@tailwindcss/typography';
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+@import "tailwindcss";
+
+@plugin "@tailwindcss/forms";
+@plugin "@tailwindcss/typography";
+
+@theme {
+    --font-roboto: "Roboto";
+}
+
+main {
+    @apply text-lg;
+}
+
+main * {
+    @apply transition;
+    @apply duration-200;
+    @apply ease-in-out;
+}
+
+main h1 {
+    @apply text-4xl;
+    @apply font-bold;
+    @apply leading-loose;
+    @apply capitalize;
+}
+
+main p {
+    @apply my-4;
+}
+
+main a {
+    @apply hover:underline;
+    @apply text-blue-500;
+    @apply font-bold;
+}
+
+main b, main strong {
+    @apply font-bold;
+}
+
+main i, main em {
+    @apply italic;
+}
+
+main u {
+    @apply underline;
+}
+
+main s {
+    @apply line-through;
+}
+
+main ol,
+main ul {
+    @apply list-outside;
+    @apply ms-4;
+    @apply ps-4;
+    @apply my-4;
+}
+
+main ol {
+    @apply list-decimal;
+}
+
+main ul {
+    @apply list-disc;
+}
+
+main li {
+    @apply pb-2;
+}
